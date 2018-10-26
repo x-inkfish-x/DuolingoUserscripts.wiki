@@ -1,1 +1,5 @@
-Welcome to the DuolingoUserscripts wiki!
+The intent of this project is to make it easier for userscript creators to create and maintain userscripts for Duolingo, a popular language learning website, by offering automation of data requests and relating this data to the web page, and help keep userscripts functioning even after mayor changes (hopefully). 
+
+Since it's still a fairly new project the capabilities are somewhat bare-bones, but the goal is to expand it, both by myself and hopefully with the help of other interested developers. 
+
+I'm an amateur when it comes to JavaScript development, so a lot of what I do is probably ugly and not in line with coding guidelines, and I hope that others that are more skilled in the area will step up and help make improvements to and expand the existing code. I'll endeavour to keep the script mostly up to date with changes that happen to the website, but cannot give any guarantees.
