@@ -1,12 +1,10 @@
-This page will provide a summary of various object structures you'll get from the functions. Currently a stump
+This is a summary of the structure of various Duolingo objects. Some parts have been cut to leave the most useful information more accessible. If you want to know more about the object structure, it's better to examine the objects yourself.
 
 ## [currentCourse](#duoObjects-currentCourse)
 
 ## [skill](#duoObjects-skill)
 ```
 accessible: Boolean,
-experimentsIds: Array,
-experimentalLessons: Array,
 finishedLessons: Number,
 finishedLevels: Number,
 iconId: Number,
