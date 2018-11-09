@@ -5,3 +5,5 @@ This page will provide a summary of various object structures you'll get from th
 ## [vocabulary](#duoObjects-vocabulary)
 
 ## [definition](#duoObjects-definition)
+
+## [state](#duoObjects-state)
