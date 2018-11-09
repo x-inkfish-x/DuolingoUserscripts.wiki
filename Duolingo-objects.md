@@ -2,6 +2,8 @@ This page will provide a summary of various object structures you'll get from th
 
 ## [currentCourse](#duoObjects-currentCourse)
 
+## [skill](#duoObjects-skill)
+
 ## [vocabulary](#duoObjects-vocabulary)
 
 ## [definition](#duoObjects-definition)
