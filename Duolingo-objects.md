@@ -8,4 +8,6 @@ This page will provide a summary of various object structures you'll get from th
 
 ## [definition](#duoObjects-definition)
 
+## [user](#duoObjects-user)
+
 ## [state](#duoObjects-state)
